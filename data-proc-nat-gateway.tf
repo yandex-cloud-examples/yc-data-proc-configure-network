@@ -153,6 +153,8 @@ resource "yandex_dataproc_cluster" "dataproc-cluster" {
   ]
 
   cluster_config {
+    version_id = "2.0"
+
     hadoop {
       services = ["HDFS", "YARN", "SPARK", "TEZ", "MAPREDUCE", "HIVE"]
       ssh_public_keys = [
